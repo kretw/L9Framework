@@ -1,0 +1,8 @@
+[{
+    "id": 1,
+    "name": "Katherine Zabagonskaya",
+    "age": 18,
+    "onShift": true,
+    "hiredAt": "2026-02-11",
+    "skills": ["welding", "maintenance"]
+}]

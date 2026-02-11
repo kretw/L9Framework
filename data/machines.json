@@ -1,0 +1,8 @@
+[{
+    "id": 1,
+    "name": "CNC Lathe",
+    "power": 1500,
+    "active": true,
+    "installedAt": "2022-01-10",
+    "materials": ["steel", "aluminum"]
+}]
